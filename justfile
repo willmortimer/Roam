@@ -39,7 +39,7 @@ cross-install:
 
 # Install the Rust host toolchain `cross` may need on Apple Silicon
 cross-host-toolchain:
-    rustup toolchain list | rg -q '^stable-x86_64-unknown-linux-gnu' || rustup toolchain install stable-x86_64-unknown-linux-gnu --force-non-host
+    rustup toolchain list | rg -q '^1.100.1-x86_64-unknown-linux-gnu' || rustup toolchain install 1.100.1-x86_64-unknown-linux-gnu --force-non-host
 
 # Show the active Rust toolchain plus repo-managed auxiliary tools
 rust-toolchain:
